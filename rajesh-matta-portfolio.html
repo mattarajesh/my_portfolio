@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rajesh Matta, Python developer</title>
+<meta name="claude:search" content="A one-page developer portfolio for Rajesh Matta showing Python, Django and machine learning skills, projects, training, education and contact details. It is a clean personal resume website.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f4f5ff;--card:#fff;--ink:#17163a;--mute:#585a80;--line:#dcdef5;--acc:#4b3fd6;--tag:#ecebff;--hero:#1d1857;--on:#fff;--glow:#5ef2c2;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0e0d24;--card:#19183a;--ink:#edeeff;--mute:#aaacd3;--line:#302e62;--acc:#a9a1ff;--tag:#29275a;--hero:#1d1857}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0e0d24;--card:#19183a;--ink:#edeeff;--mute:#aaacd3;--line:#302e62;--acc:#a9a1ff;--tag:#29275a;--hero:#1d1857}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 Figtree,system-ui,sans-serif}
+a{color:var(--acc);font-weight:600;text-underline-offset:3px}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+.top{background:radial-gradient(circle at 85% 20%,#6a4ff0 0,transparent 45%),radial-gradient(circle at 10% 100%,#0f6f78 0,transparent 45%),var(--hero);color:var(--on)}
+nav,header,main{max-width:62rem;margin:auto;padding-left:1.25rem;padding-right:1.25rem}
+nav{display:flex;gap:1.5rem;flex-wrap:wrap;padding-top:1.25rem}nav a{color:var(--on);text-decoration:none}nav a:hover{color:var(--glow)}
+header{display:flex;align-items:center;justify-content:space-between;gap:2rem;padding-top:4rem;padding-bottom:5rem}
+h1{font-size:clamp(3rem,9vw,5.5rem);font-weight:800}
+header p{max-width:33rem;margin:1.25rem 0 2rem;font-size:1.2rem}
+.btn{display:inline-block;background:var(--glow);color:#10103a;padding:.75rem 1.5rem;border-radius:2rem;text-decoration:none}
+.face{flex:none;position:relative;width:15rem;height:15rem;display:grid;place-items:center;font:800 5rem "Bricolage Grotesque",sans-serif;overflow:hidden;
+background:linear-gradient(var(--glow) 0 0) 0 0/3rem 4px,linear-gradient(var(--glow) 0 0) 0 0/4px 3rem,linear-gradient(var(--glow) 0 0) 100% 0/3rem 4px,linear-gradient(var(--glow) 0 0) 100% 0/4px 3rem,linear-gradient(var(--glow) 0 0) 0 100%/3rem 4px,linear-gradient(var(--glow) 0 0) 0 100%/4px 3rem,linear-gradient(var(--glow) 0 0) 100% 100%/3rem 4px,linear-gradient(var(--glow) 0 0) 100% 100%/4px 3rem;background-repeat:no-repeat}
+.face:after{content:"";position:absolute;left:8%;right:8%;top:8%;height:2px;background:var(--glow);box-shadow:0 0 18px 4px var(--glow);animation:scan 3s ease-in-out infinite alternate}
+@keyframes scan{to{top:92%}}@media(prefers-reduced-motion:reduce){.face:after{animation:none;top:75%}html{scroll-behavior:auto}}
+section{padding:3.5rem 0 0}main{padding-bottom:4rem}
+h2{font-size:2rem;margin-bottom:1.5rem}h3{font-size:1.3rem;margin-bottom:.4rem}
+small{display:block;color:var(--mute);font-size:.95rem}ul{padding-left:1.1rem}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem}
+.box,article,section>ul,section>div>p:only-child{background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:1.5rem}
+dt{font-weight:600;margin-bottom:.6rem}dd{display:flex;flex-wrap:wrap;gap:.4rem}
+dd span{background:var(--tag);border-radius:2rem;padding:.2rem .8rem;font-size:.95rem}
+#projects>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:1.25rem}
+#projects article{border-top:6px solid var(--acc)}#projects ul{margin-top:1rem}
+#education>div{border-left:3px solid var(--acc);padding-left:1.5rem}
+#education article{position:relative;margin-bottom:1rem}
+#education article:before{content:"";position:absolute;left:-2.1rem;top:1.7rem;width:1rem;height:1rem;border-radius:50%;background:var(--acc)}
+section>ul{padding-left:2.5rem}
+@media(max-width:44rem){header{flex-direction:column-reverse;align-items:flex-start;padding-top:2.5rem}.face{width:9rem;height:9rem;font-size:3rem}}
+</style>
+</head>
+<body>
+<div class="top"><nav><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></nav><header><div><h1>Rajesh Matta</h1>
+<p>Computer Science graduate building backends with Python, Django and SQL, with a grounding in machine learning. I’m looking for an entry-level software developer role.</p>
+<a class="btn" href="mailto:mattarajesh9909@gmail.com">Email me</a></div><div class="face" aria-hidden="true">RM</div></header></div>
+<main>
+<section id="skills"><h2>Skills</h2><dl>
+<div class="box"><dt>Languages</dt><dd><span>Python</span></dd></div>
+<div class="box"><dt>Web</dt><dd><span>HTML</span><span>CSS</span><span>JavaScript (basics)</span></dd></div>
+<div class="box"><dt>Framework</dt><dd><span>Django</span></dd></div>
+<div class="box"><dt>Database</dt><dd><span>MySQL</span></dd></div>
+<div class="box"><dt>Machine learning fundamentals</dt><dd><span>Supervised and unsupervised learning</span><span>regression</span><span>classification</span><span>data preprocessing</span><span>model evaluation</span></dd></div>
+<div class="box"><dt>Concepts</dt><dd><span>OOP</span><span>DBMS</span><span>REST APIs</span></dd></div>
+<div class="box"><dt>Tools</dt><dd><span>Git</span><span>VS Code</span></dd></div>
+</dl></section>
+<section id="projects"><h2>Projects</h2><div>
+<article><h3>Facial recognition attendance system</h3><small>Python, OpenCV</small>
+<ul><li>Built an automated attendance system using real-time face recognition.</li><li>Implemented dataset creation, model training and live identification.</li><li>Improved attendance accuracy by reducing manual intervention.</li></ul></article>
+<article><h3>Student management system</h3><small>Python, Django, MySQL</small>
+<ul><li>Developed a web application using Django and MySQL.</li><li>Implemented authentication, CRUD operations and student search.</li><li>Designed a relational database for efficient student record management.</li></ul></article>
+</div></section>
+<section><h2>Training</h2><div><article><h3>Python Full Stack Development</h3><small>360digrii Institute, Hyderabad. 6-month intensive program.</small>
+<p>Python, Django, SQL, HTML, CSS, JavaScript, Git and REST APIs, with hands-on Django and MySQL applications.</p></article></div></section>
+<section id="education"><h2>Education</h2><div>
+<article><h3>M.Tech, Artificial Intelligence and Data Science</h3><small>Kakinada Institute of Engineering and Technology (JNTUK), 2024–2026</small></article>
+<article><h3>B.Tech, Computer Science and Engineering (Data Science)</h3><small>Kakinada Institute of Engineering and Technology (JNTUK), 2020–2024. CGPA 7.05</small></article>
+<article><h3>Intermediate</h3><small>Tirumala Junior College, Rajahmundry, 2018–2020. CGPA 9.0</small></article>
+<article><h3>SSC</h3><small>Dr. KKRs Gowtham School, Rajahmundry, 2017–2018. CGPA 9.3</small></article>
+</div></section>
+<section><h2>Certifications</h2><ul>
+<li>Python (Basic), HackerRank</li><li>SQL (Basic), HackerRank</li><li>Python Certification, Edyst</li><li>Frontend Development (HTML, CSS), Coding Ninjas</li><li>Introduction to Data Science, Infosys Springboard</li></ul></section>
+<section><h2>Strengths</h2><ul>
+<li>Strong problem-solving and analytical skills.</li><li>Quick learner who adapts to new technologies.</li><li>Good understanding of Python, SQL, DBMS and OOP.</li><li>Team player with a positive attitude and willingness to learn.</li></ul></section>
+<section id="contact"><h2>Contact</h2><div><p><a href="mailto:mattarajesh9909@gmail.com">mattarajesh9909@gmail.com</a></p><p><a href="tel:+918500444918">+91 85004 44918</a></p></div></section>
+</main>
+</body>
+</html>
